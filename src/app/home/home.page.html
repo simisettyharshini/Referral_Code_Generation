@@ -1,0 +1,25 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-title>Refer & Earn</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+
+  <ion-card>
+    <ion-card-header>
+      <ion-card-title>Your Referral Code</ion-card-title>
+    </ion-card-header>
+
+    <ion-card-content>
+      <h2>{{ referralCode }}</h2>
+
+      <p>Invite friends and earn rewards 🎉</p>
+
+      <ion-button expand="block" color="success" (click)="shareViaWhatsApp()">
+        Share via WhatsApp
+      </ion-button>
+    </ion-card-content>
+  </ion-card>
+
+</ion-content>

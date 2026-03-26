@@ -1,0 +1,22 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-title>Login</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+
+  <ion-item>
+    <ion-input
+      type="tel"
+      maxlength="10"
+      placeholder="Enter Mobile Number"
+      [(ngModel)]="mobileNumber">
+    </ion-input>
+  </ion-item>
+
+  <ion-button expand="block" (click)="login()">
+    Continue
+  </ion-button>
+
+</ion-content>

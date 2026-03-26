@@ -1,0 +1,7 @@
+{
+  "name": "referralApp",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}
